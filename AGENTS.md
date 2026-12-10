@@ -48,6 +48,7 @@ because none exist in this repository.
 
 ## Tracked Files Overview
 
+- `.versionrc.cjs`: Changelog headings and release settings.
 - None. `git ls-files` returned no tracked files at time of writing.
 - If files are added to git, list each tracked file in directory order
   here.
@@ -223,7 +224,7 @@ because none exist in this repository.
 
 ## CI and Release
 
-- No CI or release configuration exists in the repo.
+- `.versionrc.cjs` defines changelog headings. No CI is configured.
 
 ## Conventions
 
